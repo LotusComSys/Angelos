@@ -1,18 +1,22 @@
 # LotusCom Angelos
 
-LotusCom Angelos is the LotusCom mission critical push to talk (MCPTT) platform, based on IMS and the SIP protocol and integrated with LotusCom Janus and LotusCom JanusPlus. This repository holds the lab demo build, published as a compiled package for limited evaluation use.
+LotusCom Angelos is the MCPTT platform from LotusCom, based on 3GPP Release 18 MCPTT, MCData and MCVideo, SIP based on IMS.
 
-## Lab demo
+It provides group and private mission critical calls, Push to Video, MCData messaging, dispatcher operation with multiple dispatcher seats, location, SOS, recording, multi vendor UE support through standard SIP/IMS interfaces, and multi tenant service with isolation between tenants. LI/DPI access is provided for authorized operator and national requirements. LotusCom Angelos integrates with LotusCom Janus and LotusCom JanusPlus IMS and with operator IMS environments.
 
-**LotusCom Angelos, release v5.1.0-lab**
-Mission critical push to talk platform on IMS and SIP, integrated with LotusCom Janus and LotusCom JanusPlus.
-Package: LotusCom-Angelos-Lab-Demo-5.1.0.zip
-Download: https://github.com/LotusComSys/Angelos/releases/tag/v5.1.0-lab
+## Demo download
 
-The package contains the compiled Angelos server for Linux, the lab licence, the configuration file, the demo script, the standard offline map package, the product symbol files, and SHA256 checksums.
+LotusCom Angelos version 10.0 2027 demo: https://github.com/LotusComSys/Angelos/releases/download/v10.0-2027-demo/LotusCom_Angelos_version-10.0_2027_Demo_GitHub.zip
 
-## Licensing
+Demo limits: 2 tenants, 50 users, 5 dispatcher seats. Demo licence expires 2027-03-09. Documents and slides in the demo package are PDF.
 
-The lab build is licensed for 3 tenants, 200 users and 10 dispatcher seats for 90 days. Commercial licensing is by tenant, user and dispatcher seat count. For production deployment, sizing and integration, contact LotusCom at Syed.Shakeeb@lotuscom.net.
+## Install
 
-More about LotusCom: https://www.lotuscom.net
+Download and extract the demo package, then follow README-DEMO inside the package and the installation guide PDF. The guided setup wizard configures tenants, users, dispatcher seats, certificates and network interfaces for the installation.
+
+## Contact
+
+info@lotuscom.net
+sales@lotuscom.net
+
+More reach. Less lock-in.
