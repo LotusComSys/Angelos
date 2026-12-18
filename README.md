@@ -8,6 +8,8 @@ It provides group and private mission critical calls, Push to Video, MCData mess
 
 LotusCom Angelos version 10.0 2027 demo: https://github.com/LotusComSys/Angelos/releases/download/v10.0-2027-demo/LotusCom_Angelos_version-10.0_2027_Demo_GitHub.zip
 
+Android MCPTT demo APK: https://github.com/LotusComSys/Angelos/releases/download/v10.0-2027-demo/LotusCom-Angelos-Android-10.0.0.apk
+
 Demo limits: 2 tenants, 50 users, 5 dispatcher seats. Demo licence expires 2027-03-09. Documents and slides in the demo package are PDF.
 
 ## Install
